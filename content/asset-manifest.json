@@ -1,0 +1,88 @@
+{
+  "portrait": true,
+  "model": false,
+  "resume": true,
+  "screenshots": {
+    "brightsign-digital-signage": [],
+    "fruits-vegetables-delivery": [
+      {
+        "fileName": "hero.webp",
+        "src": "/images/projects/fruits-vegetables/hero.webp"
+      },
+      {
+        "fileName": "product-listing.webp",
+        "src": "/images/projects/fruits-vegetables/product-listing.webp"
+      },
+      {
+        "fileName": "ordering.webp",
+        "src": "/images/projects/fruits-vegetables/ordering.webp"
+      },
+      {
+        "fileName": "orders.webp",
+        "src": "/images/projects/fruits-vegetables/orders.webp"
+      }
+    ],
+    "saas-hrms": [],
+    "crypto-trading-dashboard": [
+      {
+        "fileName": "hero.webp",
+        "src": "/images/projects/crypto-dashboard/hero.webp"
+      },
+      {
+        "fileName": "dashboard.webp",
+        "src": "/images/projects/crypto-dashboard/dashboard.webp"
+      }
+    ],
+    "real-estate-ai-chatbot": [
+      {
+        "fileName": "hero.webp",
+        "src": "/images/projects/real-estate-ai/hero.webp"
+      },
+      {
+        "fileName": "property-listing.webp",
+        "src": "/images/projects/real-estate-ai/property-listing.webp"
+      },
+      {
+        "fileName": "chatbot.webp",
+        "src": "/images/projects/real-estate-ai/chatbot.webp"
+      },
+      {
+        "fileName": "inquiry.webp",
+        "src": "/images/projects/real-estate-ai/inquiry.webp"
+      }
+    ],
+    "stock-management": [],
+    "restaurant-website": [
+      {
+        "fileName": "hero.webp",
+        "src": "/images/projects/restaurant/hero.webp"
+      },
+      {
+        "fileName": "menu.webp",
+        "src": "/images/projects/restaurant/menu.webp"
+      },
+      {
+        "fileName": "booking.webp",
+        "src": "/images/projects/restaurant/booking.webp"
+      }
+    ],
+    "travel-booking": [
+      {
+        "fileName": "hero.webp",
+        "src": "/images/projects/travel-booking/hero.webp"
+      },
+      {
+        "fileName": "search-results.webp",
+        "src": "/images/projects/travel-booking/search-results.webp"
+      },
+      {
+        "fileName": "booking.webp",
+        "src": "/images/projects/travel-booking/booking.webp"
+      },
+      {
+        "fileName": "admin-package.webp",
+        "src": "/images/projects/travel-booking/admin-package.webp"
+      }
+    ]
+  }
+}

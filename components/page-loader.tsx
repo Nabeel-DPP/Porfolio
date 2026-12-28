@@ -14,10 +14,7 @@ export function PageLoader() {
   const [exiting, setExiting] = useState(false);
 
   useEffect(() => {
-    if (reduced) {
-      setVisible(false);
-      return;
-    }
+    if (reduced) return;
 
     const started = performance.now();
     let fadeTimer: number | undefined;
@@ -53,7 +50,7 @@ export function PageLoader() {
     if (!visible) document.documentElement.classList.remove("is-loading");
   }, [visible]);
 
-  if (!visible) return null;
+  if (reduced || !visible) return null;
 
   return (
     <div

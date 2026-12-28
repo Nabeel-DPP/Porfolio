@@ -4,7 +4,7 @@ Personal site for Nabeel Hussain, a full-stack software engineer in Lahore. The 
 
 ## Requirements
 
-- Node.js 20 or newer
+- Node.js 22 or newer
 - npm
 
 React is pinned to 19.3.0. `@react-three/fiber` 9.8 only accepts React 19 below 19.4, and that pin is also set in `package.json` `overrides`.
@@ -24,13 +24,15 @@ npm start
 
 ## Site URL
 
-Canonical links, the sitemap, and the Person schema `url` stay off until a real domain is set.
+Canonical links, the sitemap, and the Person schema `url` use the deployment host.
+
+On Vercel, the build reads `VERCEL_PROJECT_PRODUCTION_URL` or `VERCEL_URL` automatically. Set `NEXT_PUBLIC_SITE_URL` only when a custom domain should replace that host.
 
 ```bash
 NEXT_PUBLIC_SITE_URL=https://example.com
 ```
 
-Set that variable in the host’s environment, then rebuild. Do not invent a domain in the source.
+Do not invent a domain in the source.
 
 ## Where to edit content
 
@@ -54,7 +56,7 @@ Set `displayScreenshots` to `false` if a project’s images should stay off the 
 
 ## Replacing assets
 
-Put files in `public` using these names, then refresh. In development the file check is cached briefly. If a new file does not appear, restart `npm run dev`. Production reads the files at build time, so run `npm run build` again after adding them.
+Put files in `public` using these names, then restart `npm run dev` or run `npm run build` again. The build writes `content/asset-manifest.json` from the files that are present.
 
 ```text
 public/images/profile/portrait.webp
@@ -113,7 +115,7 @@ A photograph or a generated PNG is not treated as a rigged model.
 
 The site is a Next.js App Router app.
 
-- Vercel: import the repository, set `NEXT_PUBLIC_SITE_URL`, and deploy. The build command is `npm run build`.
+- Vercel: import the repository and deploy. The build command is `npm run build`. Set `NEXT_PUBLIC_SITE_URL` only for a custom domain.
 - Any Node host: `npm run build` then `npm start`. The server listens on port 3000 unless `PORT` is set.
 
 Add images and the resume before the production build you intend to publish. Files added after a build are not included until the next build.

@@ -1,13 +1,28 @@
 import { profile } from "@/content/profile";
 
-export function getSiteUrl() {
-  const value = process.env.NEXT_PUBLIC_SITE_URL?.trim();
-  if (!value) return null;
+function originFromHost(value: string) {
+  const trimmed = value.trim().replace(/\/+$/, "");
+  if (!trimmed) return null;
+  const withProtocol = /^https?:\/\//i.test(trimmed)
+    ? trimmed
+    : `https://${trimmed}`;
   try {
-    return new URL(value).origin;
+    return new URL(withProtocol).origin;
   } catch {
     return null;
   }
+}
+
+export function getSiteUrl() {
+  const explicit = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+  if (explicit) return originFromHost(explicit);
+
+  const vercelHost =
+    process.env.VERCEL_ENV === "production"
+      ? process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL
+      : process.env.VERCEL_URL || process.env.VERCEL_PROJECT_PRODUCTION_URL;
+
+  return vercelHost ? originFromHost(vercelHost) : null;
 }
 
 export function personJsonLd(siteUrl: string | null, portrait: boolean) {
