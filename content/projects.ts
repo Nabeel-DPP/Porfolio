@@ -62,23 +62,33 @@ export const projects: Project[] = [
     liveUrl: null,
     repositoryUrl: null,
     screenshotDir: "images/projects/brightsign",
-    imageOrder: ["hero.webp", "dashboard.webp", "scheduling.webp", "device-monitoring.webp"],
+    imageOrder: [
+      "hero.webp",
+      "devices.webp",
+      "schedule.webp",
+      "offline-playback.webp",
+      "pairing-ota.webp",
+    ],
     captions: {
       "hero.webp": {
-        alt: "BrightSign digital signage platform overview",
+        alt: "BrightSign digital signage platform overview with CMS and player screen",
         caption: "Platform overview",
       },
-      "dashboard.webp": {
-        alt: "BrightSign content management dashboard",
-        caption: "Content management dashboard",
+      "devices.webp": {
+        alt: "Signage CMS devices list with player connection and storage",
+        caption: "Device monitoring",
       },
-      "scheduling.webp": {
-        alt: "BrightSign scheduling interface",
+      "schedule.webp": {
+        alt: "36-day rotation schedule with program phases",
         caption: "Scheduling and program phases",
       },
-      "device-monitoring.webp": {
-        alt: "BrightSign device monitoring view",
-        caption: "Device monitoring",
+      "offline-playback.webp": {
+        alt: "Offline playback path from CMS sync to SD card cache",
+        caption: "Offline playback from SD card",
+      },
+      "pairing-ota.webp": {
+        alt: "Player pairing code and over-the-air release rollout",
+        caption: "Pairing and remote updates",
       },
     },
     displayScreenshots: true,
@@ -190,20 +200,23 @@ export const projects: Project[] = [
     liveUrl: null,
     repositoryUrl: null,
     screenshotDir: "images/projects/hrms",
-    imageOrder: ["hero.webp", "dashboard.webp", "employee-management.webp"],
+    imageOrder: ["hero.webp", "dashboard.webp", "details.webp", "auth.webp"],
     captions: {
       "hero.webp": {
-        alt: "SaaS HRMS platform interface",
+        alt: "Pixalbotics HRMS dashboard overview",
         caption: "Platform overview",
       },
       "dashboard.webp": {
-        alt: "SaaS HRMS dashboard",
+        alt: "HRMS dashboard with attendance, leave, and live presence",
         caption: "Dashboard",
       },
-      "employee-management.webp": {
-        alt: "SaaS HRMS product screen",
-        caption:
-          "Product screen. Update this caption in content/projects.ts if it should describe a specific module.",
+      "details.webp": {
+        alt: "HRMS attendance studio, goals, and daily presence metrics",
+        caption: "Attendance and presence",
+      },
+      "auth.webp": {
+        alt: "HRMS sign-in and create account screens",
+        caption: "Sign-in and account setup",
       },
     },
     displayScreenshots: true,
@@ -371,19 +384,23 @@ export const projects: Project[] = [
     liveUrl: null,
     repositoryUrl: null,
     screenshotDir: "images/projects/stock-management",
-    imageOrder: ["hero.webp", "dashboard.webp", "inventory.webp"],
+    imageOrder: ["hero.webp", "inventory.webp", "movements.webp", "architecture.webp"],
     captions: {
       "hero.webp": {
-        alt: "Stock management system overview",
+        alt: "Stock management overview with levels and reorder list",
         caption: "Product overview",
       },
-      "dashboard.webp": {
-        alt: "Stock management dashboard",
-        caption: "Dashboard",
-      },
       "inventory.webp": {
-        alt: "Stock management inventory screen",
+        alt: "Stock management products and inventory levels",
         caption: "Inventory screen",
+      },
+      "movements.webp": {
+        alt: "Stock in and stock out movement log",
+        caption: "Stock movements",
+      },
+      "architecture.webp": {
+        alt: "Stock management MERN flow from database to interface",
+        caption: "Database, API, and interface",
       },
     },
     displayScreenshots: true,

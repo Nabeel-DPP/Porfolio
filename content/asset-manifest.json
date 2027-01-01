@@ -3,7 +3,28 @@
   "model": false,
   "resume": true,
   "screenshots": {
-    "brightsign-digital-signage": [],
+    "brightsign-digital-signage": [
+      {
+        "fileName": "hero.webp",
+        "src": "/images/projects/brightsign/hero.webp"
+      },
+      {
+        "fileName": "devices.webp",
+        "src": "/images/projects/brightsign/devices.webp"
+      },
+      {
+        "fileName": "schedule.webp",
+        "src": "/images/projects/brightsign/schedule.webp"
+      },
+      {
+        "fileName": "offline-playback.webp",
+        "src": "/images/projects/brightsign/offline-playback.webp"
+      },
+      {
+        "fileName": "pairing-ota.webp",
+        "src": "/images/projects/brightsign/pairing-ota.webp"
+      }
+    ],
     "fruits-vegetables-delivery": [
       {
         "fileName": "hero.webp",
@@ -22,7 +43,24 @@
         "src": "/images/projects/fruits-vegetables/orders.webp"
       }
     ],
-    "saas-hrms": [],
+    "saas-hrms": [
+      {
+        "fileName": "hero.webp",
+        "src": "/images/projects/hrms/hero.webp"
+      },
+      {
+        "fileName": "dashboard.webp",
+        "src": "/images/projects/hrms/dashboard.webp"
+      },
+      {
+        "fileName": "details.webp",
+        "src": "/images/projects/hrms/details.webp"
+      },
+      {
+        "fileName": "auth.webp",
+        "src": "/images/projects/hrms/auth.webp"
+      }
+    ],
     "crypto-trading-dashboard": [
       {
         "fileName": "hero.webp",
@@ -51,7 +89,24 @@
         "src": "/images/projects/real-estate-ai/inquiry.webp"
       }
     ],
-    "stock-management": [],
+    "stock-management": [
+      {
+        "fileName": "hero.webp",
+        "src": "/images/projects/stock-management/hero.webp"
+      },
+      {
+        "fileName": "inventory.webp",
+        "src": "/images/projects/stock-management/inventory.webp"
+      },
+      {
+        "fileName": "movements.webp",
+        "src": "/images/projects/stock-management/movements.webp"
+      },
+      {
+        "fileName": "architecture.webp",
+        "src": "/images/projects/stock-management/architecture.webp"
+      }
+    ],
     "restaurant-website": [
       {
         "fileName": "hero.webp",
